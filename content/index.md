@@ -1,5 +1,6 @@
 ---
 title: Journey into Sumanth's brain
+description: Gateway into Sumanth's brain — learnings on cybersecurity, engineering, and life.
 ---
 **Disclaimer:** This is my personal blog and my posts/views does not reflect my current or previous Employers. 
 
